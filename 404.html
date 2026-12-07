@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Page not found</title>
+  <meta name="robots" content="noindex">
+  <script>
+    (function () {
+      var p = location.pathname;
+      if (p === "/auction-war-room" || p.indexOf("/auction-war-room/") === 0) {
+        var rest = p.replace(/^\/auction-war-room\/?/, "");
+        if (rest === "results.html") rest = "";
+        location.replace("/ipl-auction-war-room/" + rest + location.search + location.hash);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <p>Page not found. Looking for <a href="https://kshitijv97.github.io/ipl-auction-war-room/">IPL Auction War Room</a>?</p>
+</body>
+</html>
